@@ -1,0 +1,51 @@
+state,area_codes,time_zone,mon_fri_window,sat_window,sun_window,holidays_notes,quiet_hours_federal_fallback
+Alabama,205|251|256|334|659,CST/CDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified (some legacy restrictions on holidays for calls not strict for texts),21:00-08:00 daily
+Alaska,907,AKST/AKDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Arizona,480|520|602|623|928,MST (no DST),08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Arkansas,327|479|501|870,CST/CDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+California,209|213|279|310|323|408|415|424|510|530|559|619|626|650|657|661|707|714|760|805|818|831|858|909|916|925|949|951,PST/PDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Colorado,303|719|720|970|983,MST/MDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Connecticut,203|475|860|959,EST/EDT,08:00-21:00,08:00-21:00,08:00-21:00,No calls on Sundays before 11 AM,21:00-08:00 daily
+Delaware,302,EST/EDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Florida,239|305|321|324|352|386|407|561|727|754|772|786|813|850|863|904|941|954,EST/EDT,08:00-20:00,08:00-20:00,08:00-20:00,Max 3 promotional texts/24h; No calls on legal state holidays,20:00-08:00 daily
+Georgia,229|404|470|478|678|706|762|770|912,EST/EDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Hawaii,808,HST (no DST),08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Idaho,208|986,MST/MDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Illinois,217|224|309|312|331|618|630|708|773|779|815|847|872,CST/CDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Indiana,219|260|317|463|574|765|812|930,EST/EDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Iowa,319|515|563|641|712,CST/CDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Kansas,316|620|785|913,CST/CDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Kentucky,270|364|502|606|859,EST/EDT and CST/CDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Louisiana,225|318|337|504|985,CST/CDT,08:00-21:00,08:00-21:00,08:00-21:00,No calls on Sundays or legal state holidays,21:00-08:00 daily
+Maine,207,EST/EDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Maryland,227|240|301|410|443|667,EST/EDT,08:00-20:00,08:00-20:00,08:00-20:00,Max 3 promotional texts/24h,20:00-08:00 daily
+Massachusetts,339|351|413|508|617|774|781|857|978,EST/EDT,08:00-20:00,08:00-20:00,08:00-20:00,None specified,20:00-08:00 daily
+Michigan,231|248|269|313|517|586|734|810|906|947|989,EST/EDT,08:00-20:00,08:00-20:00,08:00-20:00,None specified,20:00-08:00 daily
+Minnesota,218|320|507|612|651|763|952,CST/CDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Mississippi,228|601|662|769,CST/CDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Missouri,235|314|417|557|573|636|660|816,CST/CDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Montana,406,MST/MDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Nebraska,308|402|531,CST/CDT and MST/MDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Nevada,702|725|775,PST/PDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+New Hampshire,603,EST/EDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+New Jersey,201|551|609|640|732|848|856|862|908|973,EST/EDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+New Mexico,505|575,MST/MDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+New York,212|315|332|347|516|518|585|607|631|646|680|716|845|914|917|929|934,EST/EDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+North Carolina,252|336|704|743|828|910|980|984,EST/EDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+North Dakota,701,CST/CDT and MST/MDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Ohio,216|220|234|283|326|330|380|419|440|513|567|614|740|937,EST/EDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Oklahoma,405|539|572|580|918,CST/CDT,08:00-20:00,08:00-20:00,08:00-20:00,Max 3 promotional texts/24h on same topic,20:00-08:00 daily
+Oregon,458|503|541|971,PST/PDT and MST/MDT,08:00-21:00,08:00-21:00,08:00-21:00,Max 3 promotional texts/24h (some sources),21:00-08:00 daily
+Pennsylvania,215|223|267|272|412|484|570|610|717|724|814|878,EST/EDT,08:00-21:00,08:00-21:00,08:00-21:00,No calls on Sundays before noon,21:00-08:00 daily
+Rhode Island,401,EST/EDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+South Carolina,803|839|843|854|864,EST/EDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+South Dakota,605,CST/CDT and MST/MDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Tennessee,423|615|629|731|865|901|931,EST/EDT and CST/CDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Texas,210|214|254|281|325|346|361|409|430|432|469|512|682|713|737|806|817|830|903|915|936|940|956|972|979,CST/CDT and MST/MDT,08:00-21:00,08:00-21:00,08:00-21:00,SB 140 (2025) includes texts in telemarketing rules; no strict Sunday ban for consented,21:00-08:00 daily
+Utah,385|435|801,MST/MDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Vermont,802,EST/EDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Virginia,276|434|540|571|703|757|804|826,EST/EDT,08:00-21:00,08:00-21:00,08:00-21:00,10-year opt-out period required via STOP,21:00-08:00 daily
+Washington,206|253|360|425|509,PST/PDT,08:00-20:00,08:00-20:00,08:00-20:00,None specified,20:00-08:00 daily
+West Virginia,304|681,EST/EDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Wisconsin,262|274|414|534|608|715|920,CST/CDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
+Wyoming,307,MST/MDT,08:00-21:00,08:00-21:00,08:00-21:00,None specified,21:00-08:00 daily
